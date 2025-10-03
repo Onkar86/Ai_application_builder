@@ -1,0 +1,5 @@
+{
+  "name": "AI Application Builder",
+  "description": "An AI-powered tool that generates React application code and UI previews from natural language prompts, simulating a local development environment in the browser.",
+  "requestFramePermissions": []
+}
